@@ -1,0 +1,6 @@
+{
+  "name": "MedAI Portal",
+  "description": "An AI-powered clinical portal for smart symptom checking, health diagnostics, chat companion, and specialist booking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
